@@ -1,0 +1,32 @@
+@import"tailwindcss";
+
+
+*{
+    font-family: "Inter", sans-serif;
+}
+
+
+.banner-container {
+  position: relative;
+  text-align: center;
+  color: white; /* Make text readable on dark images */
+}
+
+.banner-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* Centers text perfectly */
+  width: 80%; /* Limits width for better legibility */
+}
+
+
+   
+
+            
